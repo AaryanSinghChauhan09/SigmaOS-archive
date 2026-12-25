@@ -1,6 +1,6 @@
 # SigmaOS-archive
 
-Archive utilities component for SigmaOS — tar/zip/compression packaging and extraction
+Archive engine for SigmaOS — create/list/extract for tar, tar.gz/tgz, and zip with zip-slip-safe extraction
 
 - **Category:** System
 - **Engine:** component

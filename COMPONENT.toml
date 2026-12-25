@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-archive"
 tier = 1
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "Archive utilities component for SigmaOS — tar/zip/compression packaging and extraction"
@@ -12,6 +12,6 @@ provides = ["sigmaos-archive"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
+status = "Implemented"
 test_evidence = "Inline unit tests in src/main.rs"
 next_milestone = "Real implementation"
