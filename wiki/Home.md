@@ -4,7 +4,7 @@ Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extract
 
 ## Overview
 
-`SigmaOS-archive` is a SigmaOS component repository (tier 1, scaffold maturity).
+`SigmaOS-archive` is a SigmaOS component repository (tier 1, Implemented maturity).
 It follows the fleet-wide engineering principles: single responsibility,
 fail-fast errors, secure defaults, AAA-tested code, and SigmaOS identity
 only.
