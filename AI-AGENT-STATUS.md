@@ -1,7 +1,7 @@
 # SigmaOS-archive — Agent Status
 
 - **Component:** SigmaOS-archive
-- **Description:** Archive utilities component for SigmaOS — tar/zip/compression packaging and extraction
+- **Description:** Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extraction
 - **Implementation:** Rust crate — scaffold seed (16-line start/stop stub)
 - **Language:** rust · **Maturity:** Scaffold
 - **Tests:** inline unit tests in src/main.rs · **CI workflows:** 1

@@ -4,7 +4,7 @@ version="0.1.0"
 edition="2021"
 license="GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-archive"
-description = "Archive utilities component for SigmaOS — tar/zip/compression packaging and extraction"
+description = "Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extraction"
 [lib]
 name="sigmaos_archive_lib"
 path="src/lib.rs"

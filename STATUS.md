@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Archive utilities component for SigmaOS — tar/zip/compression packaging and extraction
+- **Description:** Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extraction
 - **Working State:** **Implemented — tar/tar.gz/zip create/list/extract**
 - **Component Metadata:** Name `SigmaOS-archive` · Version `0.1.0` · Tier `1`
 - **Declared Maturity:** `Beta`

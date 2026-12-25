@@ -4,7 +4,7 @@ tier = 1
 stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Archive utilities component for SigmaOS — tar/zip/compression packaging and extraction"
+description = "Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extraction"
 upstream = []
 
 [contract]
