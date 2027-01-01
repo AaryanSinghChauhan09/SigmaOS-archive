@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extraction
- Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extraction
+ SigmaOS component: Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extraction
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
